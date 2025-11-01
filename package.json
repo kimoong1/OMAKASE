@@ -1,0 +1,38 @@
+{
+  "name": "sejong-sushi-oishi",
+  "version": "1.0.0",
+  "description": "세종초밥 오이시 - 세종 최고급 오마카세 & 횟집 공식 웹사이트",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "세종오마카세",
+    "세종횟집",
+    "세종초밥",
+    "세종일식",
+    "세종맛집",
+    "오마카세",
+    "초밥",
+    "횟집",
+    "일식당",
+    "단체석",
+    "sejong",
+    "omakase",
+    "sushi",
+    "japanese-restaurant"
+  ],
+  "author": "세종초밥 오이시",
+  "license": "UNLICENSED",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sejong-sushi-oishi/website.git"
+  },
+  "homepage": "https://세종초밥오이시.com",
+  "bugs": {
+    "email": "contact@세종초밥오이시.com"
+  }
+}
