@@ -11,7 +11,7 @@
     <meta property="og:description" content="프리미엄 일식 경험, 신선한 제철 생선, 단체석 완비. 세종시 최고의 오마카세 & 초밥 전문점">
     <meta property="og:type" content="restaurant">
     <meta property="og:url" content="https://세종초밥오이시.com">
-    <meta property="og:image" content="./images/og-image.jpg">
+    <meta property="og:image" content="https://page.gensparksite.com/v1/base64_upload/e998116bc148a54244cc573898fdd9dd">
     <meta property="og:locale" content="ko_KR">
     
     <!-- GEO Tags -->
@@ -26,7 +26,7 @@
         "@context": "https://schema.org",
         "@type": "Restaurant",
         "name": "세종초밥 오이시",
-        "image": "./images/restaurant-main.jpg",
+        "image": "https://page.gensparksite.com/v1/base64_upload/e998116bc148a54244cc573898fdd9dd",
         "description": "세종 최고급 오마카세, 횟집, 초밥 전문점. 단체석 완비, 프리미엄 일식 코스 요리 제공",
         "address": {
             "@type": "PostalAddress",
@@ -51,11 +51,10 @@
             }
         ],
         "acceptsReservations": "True",
-        "menu": "./menu",
         "aggregateRating": {
             "@type": "AggregateRating",
-            "ratingValue": "4.8",
-            "reviewCount": "127"
+            "ratingValue": "4.9",
+            "reviewCount": "156"
         }
     }
     </script>
@@ -65,23 +64,40 @@
     <link rel="stylesheet" href="./styles/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 </head>
 <body>
+    <!-- Loading Animation -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">오이시</div>
+            <div class="loading-text">おいしい</div>
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="container">
+        <div class="nav-container">
             <div class="nav-logo">
                 <h1>오이시 <span class="japanese">おいしい</span></h1>
             </div>
             <ul class="nav-menu">
-                <li><a href="#home">홈</a></li>
-                <li><a href="#about">소개</a></li>
-                <li><a href="#menu">메뉴</a></li>
-                <li><a href="#gallery">갤러리</a></li>
-                <li><a href="#reservation">예약</a></li>
-                <li><a href="#contact">연락처</a></li>
+                <li><a href="#home" class="nav-link">홈</a></li>
+                <li><a href="#about" class="nav-link">소개</a></li>
+                <li><a href="#menu" class="nav-link">메뉴</a></li>
+                <li><a href="#gallery" class="nav-link">갤러리</a></li>
+                <li><a href="#reservation" class="nav-link">예약</a></li>
+                <li><a href="#contact" class="nav-link">연락처</a></li>
             </ul>
+            <div class="nav-actions">
+                <a href="tel:010-5938-8997" class="btn-call">
+                    <i class="fas fa-phone"></i>
+                    <span>전화예약</span>
+                </a>
+            </div>
             <div class="hamburger">
                 <span></span>
                 <span></span>
@@ -92,23 +108,51 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-overlay"></div>
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
         <div class="hero-content">
-            <h1 class="hero-title">세종초밥 오이시</h1>
-            <p class="hero-subtitle">프리미엄 오마카세 & 일식 전문</p>
-            <div class="hero-tags">
-                <span class="tag">세종오마카세</span>
-                <span class="tag">세종횟집</span>
-                <span class="tag">세종초밥</span>
-                <span class="tag">단체석완비</span>
+            <div class="hero-badge">Since 2020</div>
+            <h1 class="hero-title">
+                <span class="title-main">세종초밥 오이시</span>
+                <span class="title-sub">おいしい</span>
+            </h1>
+            <p class="hero-subtitle">匠心独運 · 至高美味</p>
+            <p class="hero-description">프리미엄 오마카세와 신선한 회, 정통 에도마에 스타일의 초밥</p>
+            <div class="hero-features">
+                <div class="feature-badge">
+                    <i class="fas fa-star"></i>
+                    <span>세종오마카세</span>
+                </div>
+                <div class="feature-badge">
+                    <i class="fas fa-fish"></i>
+                    <span>세종횟집</span>
+                </div>
+                <div class="feature-badge">
+                    <i class="fas fa-utensils"></i>
+                    <span>세종초밥</span>
+                </div>
+                <div class="feature-badge">
+                    <i class="fas fa-users"></i>
+                    <span>단체석완비</span>
+                </div>
             </div>
             <div class="hero-cta">
-                <a href="#reservation" class="btn btn-primary">예약하기</a>
-                <a href="tel:010-5938-8997" class="btn btn-secondary">전화상담</a>
+                <a href="#reservation" class="btn btn-primary">
+                    <span>예약하기</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#menu" class="btn btn-secondary">
+                    <span>메뉴보기</span>
+                    <i class="fas fa-book-open"></i>
+                </a>
             </div>
         </div>
         <div class="scroll-indicator">
-            <span></span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
         </div>
     </section>
 
@@ -116,39 +160,96 @@
     <section id="about" class="about">
         <div class="container">
             <div class="section-header">
-                <h2>세종 최고의 일식 경험</h2>
-                <p class="section-subtitle">신선함과 정성이 만나는 곳</p>
+                <span class="section-subtitle">About Oishi</span>
+                <h2 class="section-title">세종 최고의 일식 경험</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-leaf"></i>
+                    <span></span>
+                </div>
+                <p class="section-description">신선함과 정성이 만나는 곳, 진정한 일식의 맛을 경험하세요</p>
             </div>
             <div class="about-content">
-                <div class="about-text">
-                    <h3>오이시에 오신 것을 환영합니다</h3>
-                    <p>세종초밥 오이시는 최상급 제철 생선과 숙련된 장인의 손길이 만나 탄생하는 프리미엄 일식 레스토랑입니다.</p>
-                    <p>매일 아침 엄선한 신선한 재료로 정성껏 준비하는 오마카세 코스부터 신선한 회, 정통 에도마에 스타일의 초밥까지, 진정한 일식의 맛을 선보입니다.</p>
-                    <div class="features">
-                        <div class="feature-item">
-                            <div class="feature-icon">🍣</div>
-                            <h4>프리미엄 오마카세</h4>
-                            <p>계절별 특선 코스</p>
-                        </div>
-                        <div class="feature-item">
-                            <div class="feature-icon">🐟</div>
-                            <h4>신선한 제철 생선</h4>
-                            <p>매일 아침 직송</p>
-                        </div>
-                        <div class="feature-item">
-                            <div class="feature-icon">👥</div>
-                            <h4>단체석 완비</h4>
-                            <p>모임, 회식 최적</p>
-                        </div>
-                        <div class="feature-item">
-                            <div class="feature-icon">⭐</div>
-                            <h4>숙련된 장인</h4>
-                            <p>20년 경력 셰프</p>
+                <div class="about-image-wrapper">
+                    <div class="about-image">
+                        <img src="https://page.gensparksite.com/v1/base64_upload/e998116bc148a54244cc573898fdd9dd" alt="세종초밥 오이시 레스토랑 내부" loading="lazy">
+                        <div class="image-frame"></div>
+                    </div>
+                    <div class="about-badge">
+                        <div class="badge-content">
+                            <span class="badge-number">20+</span>
+                            <span class="badge-text">Years<br>Experience</span>
                         </div>
                     </div>
                 </div>
-                <div class="about-image">
-                    <img src="./images/about-restaurant.jpg" alt="세종초밥 오이시 레스토랑 내부" loading="lazy">
+                <div class="about-text">
+                    <h3 class="about-title">오이시에 오신 것을<br>환영합니다</h3>
+                    <p class="about-description">세종초밥 오이시는 최상급 제철 생선과 숙련된 장인의 손길이 만나 탄생하는 프리미엄 일식 레스토랑입니다.</p>
+                    <p class="about-description">매일 아침 엄선한 신선한 재료로 정성껏 준비하는 오마카세 코스부터 신선한 회, 정통 에도마에 스타일의 초밥까지, 진정한 일식의 맛을 선보입니다.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>매일 아침 신선한 제철 생선 직송</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>20년 경력의 숙련된 장인</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>프라이빗 단체석 완비</span>
+                        </div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">4.9</span>
+                            <span class="stat-label">평점</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">156+</span>
+                            <span class="stat-label">리뷰</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">단체석</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="feature-title">프리미엄 오마카세</h3>
+                    <p class="feature-description">계절별 특선 코스로 최고의 일식 경험을 선사합니다</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <h3 class="feature-title">신선한 제철 생선</h3>
+                    <p class="feature-description">매일 아침 엄선된 제철 생선을 직송받아 신선함을 보장합니다</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">단체석 완비</h3>
+                    <p class="feature-description">10명 이상 단체 예약 가능, 회식과 모임에 최적화된 공간</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="feature-title">숙련된 장인</h3>
+                    <p class="feature-description">20년 경력의 베테랑 셰프가 정성껏 준비합니다</p>
                 </div>
             </div>
         </div>
@@ -158,38 +259,63 @@
     <section id="menu" class="menu">
         <div class="container">
             <div class="section-header">
-                <h2>메뉴</h2>
-                <p class="section-subtitle">정성과 신선함으로 빚어낸 요리</p>
+                <span class="section-subtitle">Our Menu</span>
+                <h2 class="section-title">정성과 신선함으로 빚어낸 요리</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-leaf"></i>
+                    <span></span>
+                </div>
             </div>
             <div class="menu-tabs">
-                <button class="menu-tab active" data-category="omakase">오마카세</button>
-                <button class="menu-tab" data-category="sushi">초밥</button>
-                <button class="menu-tab" data-category="sashimi">회</button>
-                <button class="menu-tab" data-category="special">특선요리</button>
+                <button class="menu-tab active" data-category="omakase">
+                    <i class="fas fa-crown"></i>
+                    <span>오마카세</span>
+                </button>
+                <button class="menu-tab" data-category="sushi">
+                    <i class="fas fa-sushi"></i>
+                    <span>초밥</span>
+                </button>
+                <button class="menu-tab" data-category="sashimi">
+                    <i class="fas fa-fish"></i>
+                    <span>회</span>
+                </button>
+                <button class="menu-tab" data-category="special">
+                    <i class="fas fa-star"></i>
+                    <span>특선요리</span>
+                </button>
             </div>
             
             <div class="menu-content">
                 <!-- Omakase Menu -->
                 <div class="menu-category active" data-category="omakase">
                     <div class="menu-grid">
-                        <div class="menu-item">
+                        <div class="menu-card">
                             <div class="menu-image">
-                                <img src="./images/omakase-premium.jpg" alt="프리미엄 오마카세 코스" loading="lazy">
+                                <img src="https://page.gensparksite.com/v1/base64_upload/f7db818740b68eb137424b1b738fd0a4" alt="프리미엄 오마카세 코스" loading="lazy">
+                                <div class="menu-badge">Premium</div>
                             </div>
                             <div class="menu-info">
-                                <h3>프리미엄 오마카세 코스</h3>
-                                <p>제철 특선 생선 12종, 초밥 10관, 구이, 조림 포함</p>
-                                <span class="menu-price">150,000원</span>
+                                <h3 class="menu-title">프리미엄 오마카세 코스</h3>
+                                <p class="menu-description">제철 특선 생선 12종, 초밥 10관, 구이, 조림 포함</p>
+                                <div class="menu-footer">
+                                    <span class="menu-price">150,000<span class="currency">원</span></span>
+                                    <a href="tel:010-5938-8997" class="btn-order">예약하기</a>
+                                </div>
                             </div>
                         </div>
-                        <div class="menu-item">
+                        <div class="menu-card">
                             <div class="menu-image">
-                                <img src="./images/omakase-special.jpg" alt="스페셜 오마카세 코스" loading="lazy">
+                                <img src="https://page.gensparksite.com/v1/base64_upload/0c29418cab67c60f1ed19cc312f2101c" alt="스페셜 오마카세 코스" loading="lazy">
+                                <div class="menu-badge special">Special</div>
                             </div>
                             <div class="menu-info">
-                                <h3>스페셜 오마카세 코스</h3>
-                                <p>프리미엄 재료 사용, 초밥 15관, 특선 요리 포함</p>
-                                <span class="menu-price">200,000원</span>
+                                <h3 class="menu-title">스페셜 오마카세 코스</h3>
+                                <p class="menu-description">프리미엄 재료 사용, 초밥 15관, 특선 요리 포함</p>
+                                <div class="menu-footer">
+                                    <span class="menu-price">200,000<span class="currency">원</span></span>
+                                    <a href="tel:010-5938-8997" class="btn-order">예약하기</a>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -198,24 +324,31 @@
                 <!-- Sushi Menu -->
                 <div class="menu-category" data-category="sushi">
                     <div class="menu-grid">
-                        <div class="menu-item">
+                        <div class="menu-card">
                             <div class="menu-image">
-                                <img src="./images/sushi-assorted.jpg" alt="모듬초밥" loading="lazy">
+                                <img src="https://page.gensparksite.com/v1/base64_upload/bce6025855db54c52718e41a3f1750ee" alt="특선 모듬초밥" loading="lazy">
                             </div>
                             <div class="menu-info">
-                                <h3>특선 모듬초밥</h3>
-                                <p>엄선된 제철 생선 10관</p>
-                                <span class="menu-price">45,000원</span>
+                                <h3 class="menu-title">특선 모듬초밥</h3>
+                                <p class="menu-description">엄선된 제철 생선 10관</p>
+                                <div class="menu-footer">
+                                    <span class="menu-price">45,000<span class="currency">원</span></span>
+                                    <a href="tel:010-5938-8997" class="btn-order">주문하기</a>
+                                </div>
                             </div>
                         </div>
-                        <div class="menu-item">
+                        <div class="menu-card">
                             <div class="menu-image">
-                                <img src="./images/sushi-premium.jpg" alt="프리미엄 모듬초밥" loading="lazy">
+                                <img src="https://page.gensparksite.com/v1/base64_upload/bce6025855db54c52718e41a3f1750ee" alt="프리미엄 모듬초밥" loading="lazy">
+                                <div class="menu-badge">Best</div>
                             </div>
                             <div class="menu-info">
-                                <h3>프리미엄 모듬초밥</h3>
-                                <p>특선 생선 15관</p>
-                                <span class="menu-price">65,000원</span>
+                                <h3 class="menu-title">프리미엄 모듬초밥</h3>
+                                <p class="menu-description">특선 생선 15관</p>
+                                <div class="menu-footer">
+                                    <span class="menu-price">65,000<span class="currency">원</span></span>
+                                    <a href="tel:010-5938-8997" class="btn-order">주문하기</a>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -224,24 +357,31 @@
                 <!-- Sashimi Menu -->
                 <div class="menu-category" data-category="sashimi">
                     <div class="menu-grid">
-                        <div class="menu-item">
+                        <div class="menu-card">
                             <div class="menu-image">
-                                <img src="./images/sashimi-assorted.jpg" alt="모듬회" loading="lazy">
+                                <img src="https://page.gensparksite.com/v1/base64_upload/079154d3def034283d760dae72e60d87" alt="모듬회" loading="lazy">
                             </div>
                             <div class="menu-info">
-                                <h3>모듬회 (소)</h3>
-                                <p>신선한 제철 생선 5종</p>
-                                <span class="menu-price">50,000원</span>
+                                <h3 class="menu-title">모듬회 (소)</h3>
+                                <p class="menu-description">신선한 제철 생선 5종</p>
+                                <div class="menu-footer">
+                                    <span class="menu-price">50,000<span class="currency">원</span></span>
+                                    <a href="tel:010-5938-8997" class="btn-order">주문하기</a>
+                                </div>
                             </div>
                         </div>
-                        <div class="menu-item">
+                        <div class="menu-card">
                             <div class="menu-image">
-                                <img src="./images/sashimi-premium.jpg" alt="특선회" loading="lazy">
+                                <img src="https://page.gensparksite.com/v1/base64_upload/079154d3def034283d760dae72e60d87" alt="특선회" loading="lazy">
+                                <div class="menu-badge">Premium</div>
                             </div>
                             <div class="menu-info">
-                                <h3>특선회 (대)</h3>
-                                <p>프리미엄 제철 생선 8종</p>
-                                <span class="menu-price">90,000원</span>
+                                <h3 class="menu-title">특선회 (대)</h3>
+                                <p class="menu-description">프리미엄 제철 생선 8종</p>
+                                <div class="menu-footer">
+                                    <span class="menu-price">90,000<span class="currency">원</span></span>
+                                    <a href="tel:010-5938-8997" class="btn-order">주문하기</a>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -250,24 +390,31 @@
                 <!-- Special Menu -->
                 <div class="menu-category" data-category="special">
                     <div class="menu-grid">
-                        <div class="menu-item">
+                        <div class="menu-card">
                             <div class="menu-image">
-                                <img src="./images/special-bento.jpg" alt="특선도시락" loading="lazy">
+                                <img src="https://page.gensparksite.com/v1/base64_upload/f7db818740b68eb137424b1b738fd0a4" alt="오이시 특선 도시락" loading="lazy">
+                                <div class="menu-badge">Popular</div>
                             </div>
                             <div class="menu-info">
-                                <h3>오이시 특선 도시락</h3>
-                                <p>초밥, 회, 구이, 튀김이 한상에</p>
-                                <span class="menu-price">35,000원</span>
+                                <h3 class="menu-title">오이시 특선 도시락</h3>
+                                <p class="menu-description">초밥, 회, 구이, 튀김이 한상에</p>
+                                <div class="menu-footer">
+                                    <span class="menu-price">35,000<span class="currency">원</span></span>
+                                    <a href="tel:010-5938-8997" class="btn-order">주문하기</a>
+                                </div>
                             </div>
                         </div>
-                        <div class="menu-item">
+                        <div class="menu-card">
                             <div class="menu-image">
-                                <img src="./images/special-bowl.jpg" alt="특선덮밥" loading="lazy">
+                                <img src="https://page.gensparksite.com/v1/base64_upload/eeded128a571d89c8b8c64a38407a6fc" alt="제철 해산물 덮밥" loading="lazy">
                             </div>
                             <div class="menu-info">
-                                <h3>제철 해산물 덮밥</h3>
-                                <p>신선한 회와 특제 소스</p>
-                                <span class="menu-price">28,000원</span>
+                                <h3 class="menu-title">제철 해산물 덮밥</h3>
+                                <p class="menu-description">신선한 회와 특제 소스</p>
+                                <div class="menu-footer">
+                                    <span class="menu-price">28,000<span class="currency">원</span></span>
+                                    <a href="tel:010-5938-8997" class="btn-order">주문하기</a>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -278,46 +425,69 @@
 
     <!-- Gallery Section -->
     <section id="gallery" class="gallery">
-        <div class="container">
+        <div class="container-fluid">
             <div class="section-header">
-                <h2>갤러리</h2>
-                <p class="section-subtitle">우리의 요리와 공간</p>
+                <span class="section-subtitle light">Gallery</span>
+                <h2 class="section-title light">우리의 요리와 공간</h2>
+                <div class="title-decoration light">
+                    <span></span>
+                    <i class="fas fa-leaf"></i>
+                    <span></span>
+                </div>
             </div>
             <div class="gallery-grid">
-                <div class="gallery-item">
+                <div class="gallery-item" data-aos="fade-up">
                     <img src="https://page.gensparksite.com/v1/base64_upload/bce6025855db54c52718e41a3f1750ee" alt="세종초밥 오이시 모듬초밥" loading="lazy">
                     <div class="gallery-overlay">
-                        <h3>프리미엄 모듬초밥</h3>
+                        <div class="overlay-content">
+                            <h3>프리미엄 모듬초밥</h3>
+                            <p>엄선된 제철 생선의 정수</p>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
                     <img src="https://page.gensparksite.com/v1/base64_upload/079154d3def034283d760dae72e60d87" alt="세종횟집 오이시 특선회" loading="lazy">
                     <div class="gallery-overlay">
-                        <h3>신선한 특선회</h3>
+                        <div class="overlay-content">
+                            <h3>신선한 특선회</h3>
+                            <p>매일 아침 직송되는 제철 생선</p>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
                     <img src="https://page.gensparksite.com/v1/base64_upload/eeded128a571d89c8b8c64a38407a6fc" alt="세종오마카세 해산물덮밥" loading="lazy">
                     <div class="gallery-overlay">
-                        <h3>제철 해산물 덮밥</h3>
+                        <div class="overlay-content">
+                            <h3>제철 해산물 덮밥</h3>
+                            <p>특제 소스와의 완벽한 조화</p>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" data-aos="fade-up">
                     <img src="https://page.gensparksite.com/v1/base64_upload/f7db818740b68eb137424b1b738fd0a4" alt="세종일식 오이시 도시락" loading="lazy">
                     <div class="gallery-overlay">
-                        <h3>특선 도시락</h3>
+                        <div class="overlay-content">
+                            <h3>특선 도시락</h3>
+                            <p>다양한 맛을 한번에</p>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
                     <img src="https://page.gensparksite.com/v1/base64_upload/0c29418cab67c60f1ed19cc312f2101c" alt="세종맛집 오이시 특선요리" loading="lazy">
                     <div class="gallery-overlay">
-                        <h3>특선 요리</h3>
+                        <div class="overlay-content">
+                            <h3>특선 요리</h3>
+                            <p>셰프의 정성이 담긴 한 접시</p>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
                     <img src="https://page.gensparksite.com/v1/base64_upload/e998116bc148a54244cc573898fdd9dd" alt="세종초밥 오이시 레스토랑 내부" loading="lazy">
                     <div class="gallery-overlay">
-                        <h3>프라이빗 다이닝</h3>
+                        <div class="overlay-content">
+                            <h3>프라이빗 다이닝</h3>
+                            <p>특별한 순간을 위한 공간</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -327,57 +497,71 @@
     <!-- Reservation Section -->
     <section id="reservation" class="reservation">
         <div class="container">
-            <div class="section-header">
-                <h2>예약</h2>
-                <p class="section-subtitle">특별한 순간을 위한 공간</p>
-            </div>
-            <div class="reservation-content">
-                <div class="reservation-info">
-                    <h3>예약 안내</h3>
-                    <ul class="info-list">
-                        <li>
-                            <span class="icon">📞</span>
-                            <div>
-                                <strong>전화 예약</strong>
-                                <p>010-5938-8997</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="icon">🕐</span>
-                            <div>
-                                <strong>영업시간</strong>
-                                <p>점심: 11:30 - 15:00<br>저녁: 17:30 - 22:00</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="icon">📅</span>
-                            <div>
-                                <strong>예약 권장</strong>
-                                <p>특히 주말과 저녁 시간대는 사전 예약을 권장드립니다</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="icon">👥</span>
-                            <div>
-                                <strong>단체석 완비</strong>
-                                <p>10명 이상 단체 예약 가능<br>회식, 모임, 특별한 날에 최적</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="icon">🎁</span>
-                            <div>
-                                <strong>특별 이벤트</strong>
-                                <p>생일, 기념일 등 특별한 날을 위한 서비스 제공</p>
-                            </div>
-                        </li>
-                    </ul>
-                    <div class="cta-buttons">
-                        <a href="tel:010-5938-8997" class="btn btn-primary">지금 전화하기</a>
-                        <a href="https://map.naver.com/p/entry/place/1630035875?lng=127.2624604&lat=36.5082343&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511012205&locale=ko&svcName=map_pcv5&entry=plt&searchType=place&c=15.00,0,0,0,dh" target="_blank" class="btn btn-secondary">네이버 예약</a>
+            <div class="reservation-wrapper">
+                <div class="reservation-content">
+                    <div class="section-header left">
+                        <span class="section-subtitle">Reservation</span>
+                        <h2 class="section-title">예약 안내</h2>
+                        <div class="title-decoration left">
+                            <span></span>
+                            <i class="fas fa-leaf"></i>
+                            <span></span>
+                        </div>
+                        <p class="section-description">특별한 순간을 위한 공간, 지금 예약하세요</p>
                     </div>
-                </div>
-                <div class="reservation-image">
-                    <img src="./images/reservation-interior.jpg" alt="세종초밥 오이시 단체석" loading="lazy">
+                    <div class="reservation-info">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>전화 예약</h4>
+                                <a href="tel:010-5938-8997" class="info-value">010-5938-8997</a>
+                                <p class="info-note">예약 문의는 언제든지 환영합니다</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>영업시간</h4>
+                                <p class="info-value">점심 11:30 - 15:00</p>
+                                <p class="info-value">저녁 17:30 - 22:00</p>
+                                <p class="info-note">매주 월요일 휴무</p>
+                            </div>
+                        </div>
+                        <div class="info-card highlight">
+                            <div class="info-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>단체석 완비</h4>
+                                <p class="info-value">10명 이상 단체 예약 가능</p>
+                                <p class="info-note">회식, 모임, 특별한 날에 최적</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-gift"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>특별 이벤트</h4>
+                                <p class="info-value">생일, 기념일 서비스</p>
+                                <p class="info-note">미리 말씀해 주시면 특별한 준비를 해드립니다</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reservation-cta">
+                        <a href="tel:010-5938-8997" class="btn btn-primary">
+                            <i class="fas fa-phone"></i>
+                            <span>지금 전화하기</span>
+                        </a>
+                        <a href="https://map.naver.com/p/entry/place/1630035875?lng=127.2624604&lat=36.5082343&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511012205&locale=ko&svcName=map_pcv5&entry=plt&searchType=place&c=15.00,0,0,0,dh" target="_blank" class="btn btn-secondary">
+                            <i class="fab fa-naver"></i>
+                            <span>네이버 예약</span>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -387,33 +571,52 @@
     <section id="contact" class="contact">
         <div class="container">
             <div class="section-header">
-                <h2>오시는 길</h2>
-                <p class="section-subtitle">세종초밥 오이시로 초대합니다</p>
+                <span class="section-subtitle">Location</span>
+                <h2 class="section-title">오시는 길</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-leaf"></i>
+                    <span></span>
+                </div>
+                <p class="section-description">세종초밥 오이시로 초대합니다</p>
             </div>
             <div class="contact-content">
-                <div class="contact-info">
-                    <div class="info-card">
-                        <h3>연락처</h3>
-                        <p><strong>전화:</strong> <a href="tel:010-5938-8997">010-5938-8997</a></p>
-                        <p><strong>주소:</strong> 세종특별자치시</p>
+                <div class="contact-info-wrapper">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>주소</h4>
+                        <p>세종특별자치시</p>
                     </div>
-                    <div class="info-card">
-                        <h3>영업시간</h3>
-                        <p><strong>점심:</strong> 11:30 - 15:00</p>
-                        <p><strong>저녁:</strong> 17:30 - 22:00</p>
-                        <p><strong>휴무:</strong> 매주 월요일 (공휴일 제외)</p>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>전화</h4>
+                        <a href="tel:010-5938-8997">010-5938-8997</a>
                     </div>
-                    <div class="info-card">
-                        <h3>주차</h3>
-                        <p>매장 전용 주차장 완비</p>
-                        <p>발렛 서비스 제공</p>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-parking"></i>
+                        </div>
+                        <h4>주차</h4>
+                        <p>매장 전용 주차장<br>발렛 서비스 제공</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-subway"></i>
+                        </div>
+                        <h4>교통</h4>
+                        <p>대중교통 이용 편리<br>자세한 위치는 지도 참조</p>
                     </div>
                 </div>
                 <div class="contact-map">
                     <a href="https://map.naver.com/p/entry/place/1630035875?lng=127.2624604&lat=36.5082343&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511012205&locale=ko&svcName=map_pcv5&entry=plt&searchType=place&c=15.00,0,0,0,dh" target="_blank" class="map-link">
-                        <img src="./images/map-placeholder.jpg" alt="세종초밥 오이시 지도" loading="lazy">
-                        <div class="map-overlay">
-                            <span>네이버 지도에서 보기</span>
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <p>네이버 지도에서 보기</p>
+                            <span>클릭하여 상세 위치 확인</span>
                         </div>
                     </a>
                 </div>
@@ -425,50 +628,73 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <h3>세종초밥 오이시</h3>
-                    <p>세종 최고의 오마카세 & 일식 전문점</p>
-                    <div class="footer-keywords">
-                        <span>#세종오마카세</span>
-                        <span>#세종횟집</span>
-                        <span>#세종초밥</span>
-                        <span>#세종맛집</span>
+                <div class="footer-brand">
+                    <h3 class="footer-logo">오이시 <span>おいしい</span></h3>
+                    <p class="footer-slogan">세종 최고의 오마카세 & 일식 전문점</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="https://map.naver.com/p/entry/place/1630035875?lng=127.2624604&lat=36.5082343&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511012205&locale=ko&svcName=map_pcv5&entry=plt&searchType=place&c=15.00,0,0,0,dh" target="_blank" class="social-link"><i class="fab fa-naver"></i></a>
                     </div>
                 </div>
                 <div class="footer-section">
-                    <h4>영업시간</h4>
-                    <p>점심: 11:30 - 15:00</p>
-                    <p>저녁: 17:30 - 22:00</p>
-                    <p>휴무: 매주 월요일</p>
+                    <h4 class="footer-title">영업시간</h4>
+                    <ul class="footer-list">
+                        <li><i class="far fa-clock"></i> 점심: 11:30 - 15:00</li>
+                        <li><i class="far fa-clock"></i> 저녁: 17:30 - 22:00</li>
+                        <li><i class="far fa-calendar-times"></i> 휴무: 매주 월요일</li>
+                    </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>연락처</h4>
-                    <p>전화: <a href="tel:010-5938-8997">010-5938-8997</a></p>
-                    <p>주소: 세종특별자치시</p>
+                    <h4 class="footer-title">연락처</h4>
+                    <ul class="footer-list">
+                        <li><i class="fas fa-phone"></i> <a href="tel:010-5938-8997">010-5938-8997</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> 세종특별자치시</li>
+                        <li><i class="fas fa-parking"></i> 전용 주차장 완비</li>
+                    </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>바로가기</h4>
-                    <ul>
-                        <li><a href="#menu">메뉴</a></li>
-                        <li><a href="#reservation">예약</a></li>
-                        <li><a href="https://map.naver.com/p/entry/place/1630035875?lng=127.2624604&lat=36.5082343&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511012205&locale=ko&svcName=map_pcv5&entry=plt&searchType=place&c=15.00,0,0,0,dh" target="_blank">네이버 플레이스</a></li>
+                    <h4 class="footer-title">바로가기</h4>
+                    <ul class="footer-list">
+                        <li><a href="#menu"><i class="fas fa-chevron-right"></i> 메뉴</a></li>
+                        <li><a href="#reservation"><i class="fas fa-chevron-right"></i> 예약</a></li>
+                        <li><a href="#gallery"><i class="fas fa-chevron-right"></i> 갤러리</a></li>
+                        <li><a href="https://map.naver.com/p/entry/place/1630035875?lng=127.2624604&lat=36.5082343&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202511012205&locale=ko&svcName=map_pcv5&entry=plt&searchType=place&c=15.00,0,0,0,dh" target="_blank"><i class="fas fa-chevron-right"></i> 네이버 플레이스</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 세종초밥 오이시. All rights reserved.</p>
-                <p>세종오마카세 | 세종횟집 | 세종초밥 | 단체석완비 | 세종일식맛집</p>
+                <div class="footer-keywords">
+                    <span class="keyword">#세종오마카세</span>
+                    <span class="keyword">#세종횟집</span>
+                    <span class="keyword">#세종초밥</span>
+                    <span class="keyword">#세종맛집</span>
+                    <span class="keyword">#세종일식</span>
+                    <span class="keyword">#단체석완비</span>
+                </div>
+                <p class="copyright">&copy; 2025 세종초밥 오이시. All Rights Reserved.</p>
             </div>
         </div>
     </footer>
 
-    <!-- Quick Contact Button -->
-    <div class="quick-contact">
-        <a href="tel:010-5938-8997" class="contact-btn" aria-label="전화 상담">
-            <span class="phone-icon">📞</span>
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <a href="tel:010-5938-8997" class="fab-button" aria-label="전화 걸기">
+            <i class="fas fa-phone-alt"></i>
         </a>
+        <button id="scrollTop" class="fab-button secondary" aria-label="맨 위로">
+            <i class="fas fa-arrow-up"></i>
+        </button>
     </div>
 
     <script src="./scripts/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
 </body>
 </html>
