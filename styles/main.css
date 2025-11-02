@@ -910,7 +910,7 @@ section {
 .menu-footer {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     padding-top: 1.5rem;
     border-top: 1px solid rgba(212, 175, 55, 0.1);
 }
@@ -919,6 +919,7 @@ section {
     font-size: 2rem;
     font-weight: 900;
     color: var(--gold);
+    display: none; /* 가격 숨김 */
 }
 
 .currency {
