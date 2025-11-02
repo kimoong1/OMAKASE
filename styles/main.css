@@ -941,6 +941,77 @@ section {
     box-shadow: var(--shadow-gold);
 }
 
+.btn-order-full {
+    width: 100%;
+    padding: 1rem 2rem;
+    background: var(--gradient-gold);
+    color: var(--black);
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all var(--transition-base);
+    text-align: center;
+    display: block;
+}
+
+.btn-order-full:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-gold);
+}
+
+/* Full Menu Board */
+.full-menu-board {
+    margin: 4rem 0;
+    text-align: center;
+    padding: 3rem;
+    background: var(--black);
+    border: 2px solid var(--gold);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+}
+
+.menu-board-title {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 2rem;
+}
+
+.menu-board-image {
+    max-width: 1000px;
+    margin: 0 auto 2rem;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-gold);
+    transition: transform var(--transition-base);
+}
+
+.menu-board-image:hover {
+    transform: scale(1.02);
+}
+
+.menu-board-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    cursor: pointer;
+}
+
+.menu-board-note {
+    font-size: 1.2rem;
+    color: var(--light-gray);
+    margin-top: 1.5rem;
+}
+
+.menu-board-note a {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.menu-board-note a:hover {
+    text-decoration: underline;
+}
+
 /* ==================== GALLERY SECTION ==================== */
 .gallery {
     background: var(--black);
